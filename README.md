@@ -4,22 +4,22 @@ Projects using HTML and CSS for practice.
 
 ## What's inside
 
-- `Aniket's Hotel Website/`
-- `Blog Website/`
+- `Aniket's Hotel/`
+- `Blog : My Recent Trip to Greece/`
 - `Developer Landing Page/`
-- `Documentation Page/`
+- `Documentation Website/`
 - `Foodie/`
-- `Hospital Website/`
-- `Introduction Website/`
-- `Job Application/`
+- `Hospital Management/`
+- `Introduction to HTML Course/`
+- `Job Application Website/`
 - `Music Website/`
-- `My Fitness Website/`
-- `Online Marketplace/`
-- `Photo Gallery Website/`
-- `Portfolio Website/`
-- `The Art of Mindful Living: A Blog/`
-- `Travel Agency/`
-- `style.css`
+- `My Fitness Tips/`
+- `Online Marketplace For Artisans/`
+- `Parallax Website/`
+- `Restaurant Website/`
+- `The Coffee Palette/`
+- `The Tribute Website/`
+- `README.md` — this file
 
 ## How to view
 
